@@ -18,7 +18,9 @@ novel_tags returns a dictionary that contains metadata about the novel. In this 
     'alternative_titles': ['俺を好きなのはお前だけかよ'],
     'authors': ['Rakuda'],
     'genre': ['Comedy', 'Drama', 'Harem', 'Romance', 'School Life', 'Slice of Life'],
-    'tags': ['TL: Iyo'], 'release': '2016', 'status': 'Ongoing'
+    'tags': ['TL: Iyo'],
+    'release': '2016',
+    'status': 'Ongoing'
 }
 '''
 ```
